@@ -18,7 +18,7 @@ Here are the specifications for the two clear-text communication protocols used 
 
 Position Protocol: [[Position-Protocol|HAL -> Transformation Layer -> Interpretation Layer]]
 
-Event Protocol: [[Event-Protocol|Interpretation Layer <-> Widget Layer]]
+Event Protocol: [[Event_Protocol|Interpretation Layer <-> Widget Layer]]
 
 ==Layer Descriptions==
 
