@@ -1,4 +1,4 @@
-*Note: this Wiki has been transferred from the old Sourceforge Wiki and is currently being updated.*
+'''Note: this Wiki has been transferred from the old Sourceforge Wiki and is currently being updated.'''
 
 =Tangible Interactive Surfaces for Collaboration between Humans=
 
