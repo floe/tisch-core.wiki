@@ -1,9 +1,0 @@
-'''Description''' 
-
-'''Definition'''
-
-'''Methods'''
-
-{| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
-|}
