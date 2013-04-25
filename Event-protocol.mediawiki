@@ -117,5 +117,5 @@ which is followed by a serialized gesture. All features of this gesture now have
 contains the result of this feature, and the boundaries are omitted.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[Home|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}
