@@ -20,7 +20,7 @@ Event Protocol: [[Event-Protocol|Interpretation Layer <-> Widget Layer]]
 
 ==Layer Descriptions==
 
-[[Hardware_Abstraction-Layer|Hardware Abstraction Layer]] - basically the drivers which talk to the hardware
+[[Hardware-Abstraction-Layer|Hardware Abstraction Layer]] - basically the drivers which talk to the hardware
 
 [[Transformation-Layer|Transformation Layer]] - provides calibration from hardware to screen coordinates
 
