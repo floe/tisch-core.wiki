@@ -1,0 +1,19 @@
+'''Description''' 
+
+A specialised variant of the button is the checkbox. Tapping toggles between two states, checked and cleared. When checked, a cross is displayed on top of the widget to indicate its state.
+
+'''Definition'''
+
+<code> class Checkbox: public Button</code>
+
+<code> '''Constructor''' Checkbox( int _w, int _h, int _x = 0, int _y = 0, double angle = 0.0, RGBATexture* _tex = 0 )</code> This constructor is identical to that of the <code>Button</code> class.
+
+'''Methods'''
+
+* <code>void tap( Vector pos, int id )</code> Inverts the boolean parameter <code>checked</code>
+* <code>void set( int _checked )</code> sets the boolean parameter <code>checked</code> to <code>_checked</code>
+* <code>int get()</code> returns the value of <code>checked</code>
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

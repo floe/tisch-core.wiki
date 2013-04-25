@@ -1,0 +1,18 @@
+'''Description''' 
+
+As libTISCH relies heavily on the STL, there are occasions where pointers have to be stored in STL containers. When using normal pointers, this can easily lead to memory leaks at runtime. It is therefore advisable to use a reference-counting pointer in these cases. The SmartPtr class provides such a pointer which offers the usual pointer semantics. Additionally, it will automatically delete the object which it points to when all references have been deleted.
+
+'''Definition'''
+
+<code> template <class X> class SmartPtr</code>
+
+<code> '''Constructor''' SmartPtr( X* p = 0 )</code>
+
+'''Methods'''
+
+* All pointer operators <code> * = -> </code> can be used as with normal pointers.
+* <code> X* get()</code> will explicitly return the internally stored pointer.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libtools| &larr;]] || [[TISCH|TISCH]]
+|}

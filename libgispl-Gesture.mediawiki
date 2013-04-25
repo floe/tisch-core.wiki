@@ -1,0 +1,18 @@
+'''Description''' 
+
+This class encapsulates the concept of a gesture event. As a gesture is composed of features, it is derived from a <code>std::vector</code> of pointers to <code>FeatureBase</code> objects (see also [[libgestures_Feature|Feature]]). Due to the polymorphic nature of <code>Feature</code> objects, only pointers can be stored in the container. To avoid any potential memory leaks, these pointers are encapsulated in the <code>[[libtools_SmartPtr|SmartPtr]]</code> class.
+
+'''Definition'''
+
+<code> class Gesture: public std::vector< SmartPtr<FeatureBase> ></code>
+
+<code> '''Constructor''' Gesture( std::string _name, int _flags = 0 )</code> creates a gesture with descriptor <code>name</code>. The flags parameter determines special behaviour of the gesture: <code>GESTURE_FLAGS_STICKY</code> describes a gesture which will continue to capture input events, even if they have moved outside of the original region, <code>GESTURE_FLAGS_ONESHOT</code> describes a gesture which will only be triggered once for a specific set of input object identifiers, and <code>GESTURE_FLAGS_DEFAULT</code> determines that this gesture should be added to the default set of gestures which are stored in the interpretation layer.
+
+'''Methods'''
+
+* <code>std::string& name()</code> returns the descriptor of this gesture.
+* <code>int flags()</code> returns the gesture's flags.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libgestures| &larr;]] || [[TISCH|TISCH]]
+|}

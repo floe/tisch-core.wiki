@@ -1,0 +1,17 @@
+'''Description''' 
+
+This completely passive class can be used to display a static text label.
+
+'''Definition'''
+
+<code> class Label: public Widget</code>
+
+<code> '''Constructor''' Label( const char* text, int _w, int _h, int _x = 0, int _y = 0, double angle = 0.0, RGBATexture* _tex = 0 )</code> creates a label widget with the usual parameters and the initial label contents text.
+
+'''Methods'''
+
+* <code>void set( std::string& label )</code> changes the displayed text.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

@@ -1,0 +1,50 @@
+'''Description''' 
+
+The core element of libsimplecv is the abstract <code> Image</code> class. Three concrete implementations exist for 8-bit greylevel images (<code>IntensityImage</code>), 16-bit greylevel images (<code>ShortImage</code>) and 24-bit RGB colour images (<code>RGBImage</code>).
+
+'''Definition'''
+
+<code> class Image</code>
+
+<code> '''Constructor''' Image( int _width, int _height, double _bpp, key_t _key = 0, unsigned long long _flags = 0 )</code> creates a new image with dimensions <code>width * height</code> and <code>bpp</code> bytes per pixel (fractions are possible).
+
+'''Methods'''
+
+In all following methods, target images should always have the same size as the current image itself unless noted otherwise.
+
+* <code> unsigned char getPixel( int x, int y, int channel = 0 )</code> retrieves a single pixel value.
+* <code> void setPixel( int x, int y, unsigned char value, int channel = 0 )</code> sets a single pixel value.
+* <code> void clear( int value = 0 )</code> sets all bytes in the image to the same value.
+
+''The following functions are only available for '''RGBImage''':''
+
+* <code> void getChannel( int channel, IntensityImage& target )</code> extracts a single colour channel into <code>target</code>.
+* <code> void getIntensity( IntensityImage& target )</code> converts the RGB data into intensity data in <code>target</code>.
+* <code> void combine( const IntensityImage& red, const IntensityImage& green, const IntensityImage& blue )</code> creates an RGB image from three separate channel intensity images.
+
+''The following functions are only available for '''ShortImage''':''
+
+* <code> void update( const IntensityImage& img, const IntensityImage& mask )</code> calculates the new pixel intensity values as a weighted average between the current intensity and the intensity in <code>img. mask</code> can be used to exclude image regions from being updated.
+* <code> void subtract( const IntensityImage& source, IntensityImage& target, int invert )</code> subtracts the local intensity values from the source image. Intensity values from source are temporarily extended to 16 bit. The result is written into <code>target</code>. When <code>invert</code> is true, the source image is subtracted from the local image instead.
+* <code> void convert( IntensityImage& img )</code> converts the local 16-bit intensity values into 8-bit values and stores them in <code>img</code>.
+
+''The following functions are only available for '''IntensityImage''':''
+
+* <code> void sobel( IntensityImage& target )</code>
+* <code> void sobel()</code> apply a horizontal and a vertical Sobel operator to the image, thereby highlighting edges.
+* <code> void adaptive threshold( int radius, int bias, IntensityImage& target )</code> apply an adaptive thresholding operator to the image.
+* <code> int threshold( unsigned char value, IntensityImage& target )</code>
+* <code> int threshold( unsigned char value )</code> apply a standard global threshold to the image.
+* <code> void invert( IntensityImage& target )</code>
+* <code> void invert( )</code> subtract the image values from 255 and store the result.
+* <code> int histogram( int hg[] )</code> calculates an intensity histogram of the image.
+* <code> int intensity()</code> calculates the average image intensity.
+* <code> long long int integrate( Point start, Vector& centroid, Vector& axis1, Vector& axis2, unsigned char oldcol = 255, unsigned char newcol = 0 )</code> performs a connected-component analysis. The seed point is located at <code>start</code> while <code>oldcol</code> and <code>newcol</code> specify the colour which should be searched for and the replacement colour. Centroid, major and minor axis are stored in the respective parameters. The return value is the blob size in pixels.
+* <code> void undistort( Vector scale, Vector delta, double coeff[4], IntensityImage& target )</code> performs a generic radial undistortion on the image, based on the coefficient array.
+* <code> void despeckle( IntensityImage& target, unsigned char threshold = 8 )</code> applies either an erosion or dilatation operator to the image. A pixel is set to full intensity if at least <code>threshold</code> neighbour pixels also have full intensity.
+* <code> IntensityImage& operator-=( const IntensityImage& arg )</code>
+* <code> void subtract( const IntensityImage& i1, const IntensityImage& i2 )</code> subtracts two images from each other. Negative result values are clamped to 0.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+|}

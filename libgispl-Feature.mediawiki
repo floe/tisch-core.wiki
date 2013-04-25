@@ -1,0 +1,21 @@
+'''Description''' 
+
+The feature class is the most basic building block for the formalisms used in libTISCH. <code>Feature</code> is derived from a pure virtual class <code>FeatureBase</code>. Pointers to this base class are in turn stored in <code>Gesture</code> objects. Additionally, all features are templated with a parameter <code>Value</code> that determines the basic data type which is used as result and boundary values.
+
+'''Definition'''
+
+<code> template< class Value > class Feature: public FeatureBase</code>
+
+<code> '''Constructor''' Feature( int tf = (1<<INPUT_TYPE_COUNT)-1 )</code> Similar to <code>Regions</code>, the constructor takes a <code>flags</code> parameter which describes the types of input objects which the feature will react to. No other flags besides the input types are available.
+
+'''Methods'''
+
+* <code>Value result()</code> returns the current result of this feature.
+* <code>void bounds( std::vector<Value>& bnd )</code> sets the boundary array of this feature to <code>bnd</code>.
+* <code>int next()</code> This function needs to be overloaded in derived features which are able to provide more than one single result. When called, the next available result should be selected and 1 returned. Otherwise, 0 should be returned if no more results are available. 
+* <code>void load( InputState& state )</code> This function needs to be overloaded in all derived features. The <code>InputState</code> object contains the current state and history of all input objects within the containing region. From this data and the boundary array, the <code>load</code> function should generate one or more result values and store them internally.
+* <code>const char* name()</code> This function also has to be overloaded in all derived features and should return a constant string specifying the feature's name.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libgestures| &larr;]] || [[TISCH|TISCH]]
+|}

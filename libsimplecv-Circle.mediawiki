@@ -1,0 +1,18 @@
+'''Description''' 
+
+Similar to <code>Line</code>, this class represents the Bresenham circle algorithm and allows arbitrary operations on image pixels which are situated on a circle.
+
+'''Definition'''
+
+<code> class Circle</code>
+
+<code> '''Constructor''' Circle( Point c, int r )</code> creates a circle with centre point <code>c</code> and radius <code>r</code>.
+
+'''Methods'''
+
+* <code>void foreach( int x, int y )</code> This pure virtual method will be called once for every point on the circle. Derived classes need to overload this function with their own implementation.
+* <code>void follow()</code> executes <code>foreach</code> for all points.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+|}

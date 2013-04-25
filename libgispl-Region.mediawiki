@@ -1,0 +1,20 @@
+'''Description''' 
+
+This class is derived from <code>std::vector< Vector ></code> which describes the outline of the on-screen region as a closed polygon. The last element in the vector is implicitly connected to the first one.
+
+'''Definition'''
+
+<code> class Region: public std::vector<Vector></code>
+
+<code> '''Constructor''' Region( int flags = (1<<INPUT_TYPE_COUNT)-1 )</code> The <code>flags</code> parameter is a bitmask which can contain any of the following flags:
+<code>1 << input type</code> specifies that this region should be sensitive to the given type of input object, whereas the predefined flag <code>REGION_FLAGS_VOLATILE</code> tells the system that this region may move without explicit user interaction.
+
+'''Methods'''
+
+* <code>int contains( Vector v )</code> determines whether the parameter <code>v</code> is inside the region or not and returns 0 or 1 accordingly.
+* <code>int flags(), void flags( int f )</code> can be used to retrieve and set the region's flags.
+* <code>std::vector<Gesture> gestures</code> allows access to the gestures which are currently active for this region.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libgestures| &larr;]] || [[TISCH|TISCH]]
+|}

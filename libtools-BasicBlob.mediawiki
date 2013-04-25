@@ -1,0 +1,23 @@
+'''Description''' 
+
+This class describes a generic input object through properties such as size, position, orientation, identifier etc. All member variables are public. The name results from the computer vision term for connected components which are often used as input objects. However, entities such as tangible objects can also be described with BasicBlob.
+
+'''Definition'''
+
+<code> class BasicBlob</code>
+
+<code> '''Constructor''' BasicBlob()</code>
+
+'''Methods'''
+
+* <code> int size</code> Size of the object in arbitrary units, e.g. pixels for vision-based blobs.
+* <code> int id</code> Unique identifier for the object.
+* <code> int pid</code> Unique identifier of the parent object when available, 0 otherwise.
+* <code> Vector pos</code> Position of the object.
+* <code> Vector speed</code> Current (estimated) movement vector.
+* <code> Vector peak</code> Peak (e.g. fingertip) of the object when available.
+* <code> Vector axis1,axis2</code> Major and minor axis of the equivalent ellipse.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libtools| &larr;]] || [[TISCH|TISCH]]
+|}

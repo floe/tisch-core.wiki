@@ -1,0 +1,18 @@
+'''Description''' 
+
+The button is one of the most basic components of many interfaces. This widget reacts to two gestures, "tap" and "release" and triggers two callbacks accordingly which can be overloaded in derived widgets.
+
+'''Definition'''
+
+<code> class Button: public Widget</code>
+
+<code> '''Constructor''' Button( int _w, int _h, int _x = 0, int _y = 0, double angle = 0.0, RGBATexture* _tex = 0 )</code> creates a new button with the usual parameters. The default texture is <code>"Container.png"</code>.
+
+'''Methods'''
+
+* <code>void tap( Vector pos, int id )</code> is called when a tap event occurs. The <code>pos</code> parameter specifies the location in screen coordinates, while the <code>id</code> parameter contains the identifier of the input object which triggered the event.
+* <code>void release()</code> is called when all input objects have been removed from the region.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

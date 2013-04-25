@@ -1,0 +1,20 @@
+'''Description''' 
+
+This class provides a simple object-oriented wrapper around an execution thread. To create a new thread, a subclass of <code> Thread</code> has to be created which implements its own <code>  run()</code> method. For convenience, the class also provides access to an internal mutex object for thread synchronisation.
+
+'''Definition'''
+
+<code> class Thread</code>
+
+<code> '''Constructor''' Thread()</code>
+
+'''Methods'''
+
+* <code> virtual void* run()</code> has to be overwritten in a derived class and provides the inner thread loop.<br/>
+* <code> void start()</code> executes the <code> run()</code> method in a new thread.<br/>
+* <code> void lock()</code> acquires a lock of the thread's internal mutex. If another thread already has locked the mutex, then the call will block until the mutex is released again.<br/>
+* <code> void release()</code> releases the internal mutex, allowing other threads to lock it.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libtools| &larr;]] || [[TISCH|TISCH]]
+|}

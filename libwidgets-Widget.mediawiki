@@ -1,0 +1,29 @@
+'''Description''' 
+
+This class is the virtual base class for all other widgets. It provides the basic functionality of defining an outline in screen coordinates, drawing a texture and registering the widget with the interpretation layer.
+
+'''Definition'''
+
+<code> class Widget</code>
+
+<code> '''Constructor''' Widget( int _w, int _h, int _x = 0, int _y = 0, double _angle = 0.0, RGBATexture* _tex = 0, int _regflags = (1<<INPUT_TYPE_COUNT)-1 )</code> The parameters <code>w, h, x, y, angle</code> control the initial size, position and orientation of the widget. Note that the origin of the reference coordinate system is in the centre of the parent widget or window. The <code>tex</code> parameter can optionally point to a texture object which is used to paint the widget, whereas the <code>regflags</code> parameter can be used to specify custom flags for the internal <code>Region</code> object.
+
+'''Methods'''
+
+* <code>void glOutline2d( double ox, double oy )</code> This function should only be used in the <code>outline</code> function.
+* <code>void outline()</code> This virtual function should be overloaded in a derived widget when a non-rectangular outline is desired. To this end, three or more calls to <code>glOutline2d</code> should be made which specify points on the bounding polygon in widget-local coordinates. These points should be as close as possible to the graphical representation of the widget.
+* <code>void enter()</code> This function modifies the OpenGL matrix stack so that the local coordinate system is equal to that of the widget itself. A call to this function must always correspond to a later call to <code>leave()</code>.
+* <code>void leave()</code> This function reverts the effects of a previous <code>enter()</code> call.
+* <code>void texture( RGBATexture* tex )</code> updates the widget's texture pointer.
+* <code>void paint()</code> draws the default representation of the widget, which is a rectangle containing the default texture given in the constructor.
+* <code>void draw()</code> This virtual function can be overloaded in derived classes for more complex drawing routines. Its default implementation consists of the three method calls <code> enter(); paint(); leave();</code>. Any alternative implementation should also contain two corresponding <code>enter()</code> and <code>leave()</code> calls.
+* <code>void action( Gesture* gst )</code> This pure virtual function must be overloaded in all derived widgets. It is called when a gesture event for the widget's region has been received from the interpretation layer.
+
+* <code>void update( std::ostream* ost = 0, Widget* target = 0 )</code> ???
+* <code>void raise( Widget* widget = 0 )</code> ???
+* <code>void transform( Vector& vec, int abs = 0, int local = 0 )</code> ???
+
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

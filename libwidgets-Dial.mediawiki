@@ -1,0 +1,18 @@
+'''Description''' 
+
+The dial widget has the same purpose as a slider, which is to allow modification of a numerical value. However, this task is accomplished through rotation of a circular object. Additionally, the dial can optionally display its current value as a number on top.
+
+'''Definition'''
+
+<code> class Dial: public Widget</code>
+
+<code> '''Constructor''' Dial( int _r, int _x = 0, int _y = 0, double _angle = 0.0, RGBATexture* _tex = 0 )</code> As the dial is inherently circular, its dimensions can be specified through a single parameter <code>d</code> determining the diameter. All other parameters have the usual semantics. A default texture will be loaded from <code>"Dial.png"</code> when the <code>tex</code> parameter is 0.
+
+'''Methods'''
+
+* <code> double get()</code> returns the current position of the dial as an angle between 0 and 2<math>\pi</math>.
+* <code> void set( double val )</code> sets the dial's current position. Values outside the [0; 2<math>\pi</math>] range will be clipped.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

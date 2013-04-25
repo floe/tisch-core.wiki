@@ -1,0 +1,11 @@
+This library provides a set of basic image management and computer vision functions.
+The helper classes <code> ColorLUT, YUYVImage </code> and <code> YUV420Image</code> shall not be described in detail, as they are only used internally by the image sources to convert raw camera image data into the common luminance or RGB colour spaces.
+
+* [[libsimplecv_Image|Image]]
+* [[libsimplecv_ImageSource|ImageSource]]
+* [[libsimplecv_Line|Line]]
+* [[libsimplecv_Circle|Circle]]
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}

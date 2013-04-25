@@ -1,0 +1,18 @@
+'''Description''' 
+
+This class offers an abstract representation of the Bresenham line algorithm. It can be used to perform an arbitrary operation for all pixels in an image on a line between two points.
+
+'''Definition'''
+
+<code> class Line</code>
+
+<code> '''Constructor''' Line( Point p1, Point p2 )</code> creates a line between two points with integer coordinates.
+
+'''Methods'''
+
+* <code>void foreach( int x, int y )</code> This pure virtual method will be called once for every point on the line. Derived classes need to overload this function with their own implementation.
+* <code>void follow()</code> executes <code>foreach</code> for all points.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+|}

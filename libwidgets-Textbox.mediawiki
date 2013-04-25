@@ -1,0 +1,18 @@
+'''Description''' 
+
+The textbox class is directly derived from [[libwidgets_Widget|Widget]]. It provides a text entry area and additionally a pop-up keyboard which appears directly below the text. To show the keyboard, the text area should be tapped once. A second tap will hide the keyboard again. Although it would be possible to implement every single key as a widget, this would unnecessarily increase network traffic. As the ordered layout of the keys provides an easy way to map tap locations to keys, the keyboard is implemented as a single widget.
+
+'''Definition'''
+
+<code> class Textbox: public Widget</code>
+
+<code> '''Constructor''' Textbox( int _w, int _h0, int _h1, int _x = 0, int _y = 0, double angle = 0.0, RGBATexture* _tex = 0 )</code> creates a new textbox widget. All parameters are equal to those in the base widget with the exception of the two height parameters <code>h0,h1</code>. As the widget can have two states, <code>h0</code> specifies the height in retracted state whereas <code>h1</code> specifies the expanded height. Note that the ratio between these two heights should also be reflected in the texture, as the lower part <code>(h1 - h0)</code> will be hidden in retracted state. When no texture is specified, then the widget will load a default texture from <code>"Textbox.png"</code>.
+
+'''Methods'''
+
+* <code> std::string get()</code> retrieves a copy of the current text field contents.
+* <code> void set( std::string text )</code> changes the text field contents.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

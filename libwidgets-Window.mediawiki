@@ -1,0 +1,17 @@
+'''Description''' 
+
+The window class is derived from two separate classes: <code>GLUTWindow</code> and <code>MasterContainer</code>. The first component handles issues related to creating and managing a top-level window with an appropriate OpenGL context, while the second component handles communication with the interpretation layer as mentioned above.
+
+'''Definition'''
+
+<code> class Window: public GLUTWindow, public MasterContainer</code>
+
+<code> '''Constructor''' Window( int w, int h, std::string title, int use_mouse = 0 )</code> creates a new top-level window with dimensions <code>w * h</code> and titlebar text <code>title</code>. Should <code>use mouse</code> be set to 1, then the window will automatically generate LTP packets based on mouse pointer actions within the window. Note that when this parameter is active at the same time as another LTP source such as <code>touchd</code>, unspecified and very likely erratic behaviour will result.
+
+'''Methods'''
+
+<code>Window</code> defines no additional methods. In most cases, developers will use the methods inherited from <code>[[libwidgets_Container|Container]]</code> to add widgets to the window.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

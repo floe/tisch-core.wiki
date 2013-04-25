@@ -1,0 +1,40 @@
+'''Description''' 
+
+This class provides an object-oriented wrapper around a toplevel window with associated OpenGL context. GLUT event callbacks are translated into virtual method calls, thereby allowing easy access in derived classes.
+
+'''Definition'''
+
+<code> class GLUTWindow</code>
+
+<code> '''Constructor''' GLUTWindow( int w, int h, const std::string& title )</code> The <code>w/h</code> parameters determine the dimensions of the window, whereas the <code>title</code> parameter specifies a titlebar text.
+
+'''Methods'''
+
+* <code> void clear( float red = 0.0, float green = 0.0, float blue = 0.0, float alpha = 0.0 )</code> sets the clear colour and empties the colour and depth buffers.
+* <code> void print( const std::string& text, int x, int y )</code> displays a string at the specified position using bitmap fonts.
+* <code> void mode2D()</code> sets an orthogonal projection matrix and various other parameters for using OpenGL as a 2D rendering engine with blending.
+* <code> void title( const std::string& text )</code> sets window title
+<br/>
+* <code> void show( const RGBImage& img, int x, int y )</code>
+* <code> void show( const ShortImage& img, int x, int y )</code>
+* <code> void show( const IntensityImage& img, int x, int y )</code> These functions display a raw, unscaled image at the specified window coordinates.
+<br/>
+* <code> int getWidth()</code> returns window width
+* <code> int getHeight()</code> returns window height
+<br/>
+* <code> void swap()</code> exchanges the front and back buffers and should usually be called at the end of the <code>display</code> callback.
+* <code> void run()</code> executes the GLUT main loop and will not return. It should therefore be called at the end of the <code>main()</code> routine.
+<br/>
+* <code> void idle()</code>
+* <code> void display()</code>
+* <code> void reshape( int w, int h )</code>
+* <code> void keyboard( int key, int x, int y )</code> are the window-global virtual callback functions which are identical to the GLUT callbacks with the same names.
+<br/>
+* <code> void mouse( int num, int button, int state, int x, int y )</code>
+* <code> void passive( int num, int x, int y )</code>
+* <code> void motion( int num, int x, int y )</code>
+* <code> void entry( int num, int state )</code> are the pointer specific virtual callbacks. These also correspond to their GLUT-specific counterparts with the exception that the all have an additional first parameter <code>num</code> which contains the ID of the pointer that triggered the callback.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+|}

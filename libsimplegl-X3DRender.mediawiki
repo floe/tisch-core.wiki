@@ -1,0 +1,17 @@
+'''Description''' 
+
+This class contains a lightweight X3D rendering engine.
+
+'''Definition'''
+
+<code> class X3DRender: public TiXmlVisitor</code>
+
+<code> '''Constructor''' X3DRender()</code>
+
+'''Methods'''
+
+This class has no public methods of its own. Instead, a <code>TiXmlDocument</code> should be created, e.g. as <code>TiXmlDocument* doc = new TiXmlDocument("foo.x3d"); doc->LoadFile();</code>. Afterwards, e.g. in the <code>display</code> callback of a <code>GLUTWindow</code> object, the renderer can be instructed to traverse the document by calling <code>doc->Accept( &x3drender );</code>.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+|}

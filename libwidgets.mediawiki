@@ -1,0 +1,17 @@
+The last library, <code>libwidgets</code>, offers a high-level programming interface for rapidly building gesture-based user interfaces. These widgets are rendered using OpenGL graphics to provide speed and flexibility. The classes are designed to be easily extensible into new types of widgets.
+
+* [[libwidgets_Widget|Widget]]
+* [[libwidgets_Textbox|Textbox]]
+* [[libwidgets_Slider|Slider]]
+* [[libwidgets_Dial|Dial]]
+* [[libwidgets_Label|Label]]
+* [[libwidgets_Button|Button]]
+* [[libwidgets_Checkbox|Checkbox]]
+* [[libwidgets_Tile|Tile]]
+* [[libwidgets_Container|Container]]
+* [[libwidgets_MasterContainer|MasterContainer]]
+* [[libwidgets_Window|Window]]
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}

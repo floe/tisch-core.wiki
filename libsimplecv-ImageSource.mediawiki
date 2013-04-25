@@ -1,0 +1,36 @@
+'''Description''' 
+
+<code>ImageSource</code> is an abstract class which is used to encapsulate various kinds of camera interfaces in its derived classes <code>DirectShowImageSource</code>, <code>V4LImageSource</code> and <code>DCImageSource</code>.
+
+'''Definition'''
+
+<code> class ImageSource</code>
+
+<code> '''Constructor'''</code>
+
+<code> V4LImageSource( const std::string& path, int width, int height, int fps = 30, int debug = 0 )</code>
+
+<code> DCImageSource( int width, int height, int fps = 0, int num = 0, int verbose = 0 )</code>
+
+<code> DirectShowImageSource( int width, int height, const char* videodev = "", int verbose = 0 )</code>
+
+These constructors create concrete implementations of image sources. The parameters <code>width</code>, <code>height</code>, <code>fps</code> and <code>verbose</code> all have the same meaning. The selection of a specific camera is done either through a device path for Video4Linux, a device number for Firewire/IIDC or a device name for DirectShow.
+
+'''Methods'''
+
+* <code> int acquire()</code> instructs the camera to buffer the most recent image.
+* <code> void release()</code> releases the previously buffered image. A call to <code>acquire</code> should always be followed by a call to <code>release</code>.
+* <code> void start()</code> starts the camera's image acquisition process.
+* <code> void stop()</code> stops the camera.
+* <code> void getImage( IntensityImage& target )</code> loads the buffered image into an intensity image, possibly converting it in the process.
+* <code> void getImage( RGBImage& target )</code> loads the buffered image into an RGB image, possibly converting it in the process.
+* <code> void setFPS( int fps )</code>
+* <code> void setGain( int gain )</code>
+* <code> void setExposure( int exp )</code>
+* <code> void setShutter( int speed )</code>
+* <code> void setBrightness( int bright )</code> set various camera parameters. These may not be implemented in all image sources. Particularly the DirectShow implementation is currently lacking support for camera parameters.
+* <code> void printInfo( int feature = 0 )</code> displays either information about the selected feature or about the camera state in general.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+|}

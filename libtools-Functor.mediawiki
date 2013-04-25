@@ -1,0 +1,17 @@
+'''Description''' 
+
+A functor is a "canned function call". A reference to a normal function is stored along with a list of parameters. At a later point in time, these parameters are passed to the function and the call is executed by the functor object.
+
+'''Definition'''
+
+<code> template <typename Result> class Functor</code>
+
+<code> '''Constructor''' Functor</code> is a special case, as it should in general not be created through its constructor. Rather, the polymorphic function <code> bind</code> can be used to create a functor, e.g. as follows: <code> Functor<void> func = bind( glColor3f, 1.0, 1.0, 0.0 )</code>
+
+'''Methods'''
+
+* <code> operator() ()</code> - calls the stored function with the stored parameters, e.g. <code> func()</code>
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libtools| &larr;]] || [[TISCH|TISCH]]
+|}

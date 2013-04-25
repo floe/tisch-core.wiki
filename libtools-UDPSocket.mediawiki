@@ -1,0 +1,21 @@
+'''Description''' 
+
+This class is an object-oriented wrapper around the widely used ''Sockets'' interface for network programming. <code> UDPSocket</code> is derived from the STL class <code> std::iostream</code>. Therefore, the default stream input and output operators <code> >> << </code> can be used to transmit and receive objects as UDP packets.
+
+'''Definition'''
+
+<code> class UDPSocket: public std::iostream</code>
+
+<code> '''Constructor''' UDPSocket( const char* addr, int port, struct timeval* _timeout = 0, int _verbose = 0, int _size = 2048 ) </code>
+
+The <code>addr</code> parameter specifies the local address on which this socket should listen. This can be a hostname, an numerical address or a constant such as INADDR_ANY for all available interfaces. The <code>port</code> parameter specifies the UDP port which the socket should listen at. When this parameter is set to 0, an arbitrary unused port will be chosen by the operating system. The optional <code>timeout</code> parameter can point to a <code> struct timeval</code> object that specifies how long the socket should wait for new data to arrive before aborting the operation. When this parameter is unset, the socket will wait indefinetely. 
+
+'''Methods'''
+
+* <code> void target( const char* address, int port )</code> specifies the address and port where packets from the socket should be sent to. The address and port specification is the same as in the constructor.
+* <code> in addr t source( int* port )</code> returns the address and port where the last received packet came from. The address is returned as a 32-bit integer.
+* <code> void flush()</code>discards all buffer contents and clears all error flags, thereby resetting the socket state.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libtools| &larr;]] || [[TISCH|TISCH]]
+|}

@@ -1,0 +1,18 @@
+'''Description''' 
+
+A master container exists to handle a special case: one toplevel container should exist per application which handles issues such as communication with the interpretation layer and delivering incoming events to the correct widgets. Usually, developers only need to deal with master containers when integrating libTISCH into new windowing environments or programming languages.
+
+'''Definition'''
+
+<code> class MasterContainer: public Container</code>
+
+<code> '''Constructor''' MasterContainer( int w, int h )</code> Due to its designation as a top-level container which directly corresponds to a classic window on operating system level, the <code>MasterContainer</code> constructor lacks many of the previously used parameters. Only <code>width</code> and <code>height</code> need to be specified.
+
+'''Methods'''
+
+* <code> void update( Widget* target = 0 )</code> instructs the <code>MasterContainer</code> to send an update for the specified widget to the interpretation layer. When the <code>target</code> parameter is 0, then all widgets shall be updated.
+* <code> void adjust( int w, int h )</code> When the containing window changes its size, then the <code>MasterContainer</code> should be notified of this change by calling the adjust method with the new dimensions as parameters.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

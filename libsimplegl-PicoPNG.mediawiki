@@ -1,0 +1,18 @@
+'''Description''' 
+
+This class contains a minimal ''Portable Network Graphics (PNG)'' parser which can be used to read any RGBA PNG image file into memory. It is based on the picoPNG parser by Lode Vandevenne.
+
+'''Definition'''
+
+<code> class PNGImage</code>
+
+<code> '''Constructor''' PNGImage( const std::string& file)</code> opens the specified filename as PNG and allocates a suitable memory block for the raw image data.
+
+'''Methods'''
+
+* <code> unsigned char* data()</code> returns a pointer to the data block.
+* <code> int width(), int height()</code> return the dimensions of the image.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+|}

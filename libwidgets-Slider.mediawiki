@@ -1,0 +1,18 @@
+'''Description''' 
+
+The slider widget has the purpose of adjusting a numerical value by linearly moving an object.
+
+'''Definition'''
+
+<code> class Slider: public Widget</code>
+
+<code> '''Constructor''' Slider( int _w, int _h, int _x = 0, int _y = 0, double angle = 0.0, RGBATexture* _tex = 0 )</code> creates a new slider widget with the same parameters as the base widget. When no texture is specified, the default texture will be loaded from <code>"Container.png"</code>.
+
+'''Methods'''
+
+* <code> double get()</code> returns the current position of the slider as a fraction between 0 and 1.
+* <code> void set( double val )</code> sets the slider's current position. Values outside the [0; 1] range will be clipped.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+|}

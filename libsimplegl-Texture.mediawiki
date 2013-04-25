@@ -1,0 +1,30 @@
+'''Description''' 
+
+This class provides a generic wrapper for an OpenGL texture. It is templated with the four parameters. Several widely used default combinations of parameters are provided.
+
+'''Definition'''
+
+<code> typedef Texture < DEFAULT_TEXTURE_TARGET, GL_RGBA8, GL_RGBA, GL_UNSIGNED_BYTE > RGBATexture;</code>
+
+<code> template < int TEXTURE_TARGET, int TEXTURE_FORMAT, int DATA_FORMAT, int DATA_TYPE > class Texture</code>
+
+<code> '''Constructors'''</code>
+
+<code> Texture( GLint w, GLint h, GLenum filter = GL_LINEAR, GLenum mode = GL_REPLACE )</code> creates an empty texture with dimensions <code>w * h</code>, filtering mode <code>filter</code> and texture mode <code>mode</code>.
+
+<code> Texture( const char* pngfile, GLenum filter = GL_LINEAR, GLenum mode = GL_REPLACE )</code> creates a texture directly from a PNG file named in <code>pngfile</code>.
+
+'''Methods'''
+
+* <code> void bind( GLenum where = GL TEXTURE0 )</code> binds the texture to the specified texture unit.
+* <code> void release()</code> detaches the texture from its current texture unit.
+* <code> int width(), int height()</code> return the texture dimensions in units which are suitable for <code>glTexCoord*</code> calls. E.g., when <code>TEXTURE TARGET</code> equals <code>GL TEXTURE 2D</code>, then width and height will be 1.0.
+* <code> void load( const GLvoid* data, GLenum data_format, GLenum data_type )</code>
+* <code> void load( const char* pngfile )</code>
+* <code> void load( const IntensityImage* img )</code>
+* <code> void load( const RGBImage* img )</code> offers various methods to load data from memory or from a file into the texture.
+* <code> void read( GLvoid* data )</code> writes the texture contents to the specified memory location.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+|}

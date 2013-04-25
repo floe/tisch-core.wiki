@@ -1,0 +1,12 @@
+This library provides a collection of various low-end helper classes and templates.
+
+* [[libtools_Vector|Vector]]
+* [[libtools_BasicBlob|BasicBlob]]
+* [[libtools_UDPSocket|UDPSocket]]
+* [[libtools_Thread|Thread]]
+* [[libtools_SmartPtr|SmartPtr]]
+* [[libtools_Functor|Functor]]
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}
