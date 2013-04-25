@@ -1,0 +1,121 @@
+The event protocol is used for communication between the interpretation and widget layers.
+
+It uses several important concepts:
+* Regions: closed polygons which describe regions-of-interest on the surface
+* Gestures: gesture events are triggered by input data within a region and transmitted back to the corresponding region
+* Features: features are the building blocks of events
+
+==Features==
+
+A feature is a primitive property of all input data within a certain region. One example is the average motion vector.
+Each feature can be one of two types: single or multiple match. The latter can be triggered several times simultaneously
+within a single region, whereas the former can only be triggered once.
+
+Please note: mixing single and multi-match features within a gesture will probably not give sensible results, as you will
+only get a single match for all of them together.
+
+Features also have a bitfield of flags, which specifies the type of input data they should match (finger data, hand data...). The possible types are:
+
+* INPUT_TYPE_FINGER = 0
+* INPUT_TYPE_HAND = 1
+* INPUT_TYPE_SHADOW = 2
+* INPUT_TYPE_OBJECT = 3
+* INPUT_TYPE_OTHER = 4
+
+Finally, a feature has a result type (vector, integer..) and optionally one or more boundary values of the same type.
+
+The following features should be available in all configurations:
+* '''Motion''': average motion vector of all input data within a region
+** Feature Type: single match
+** Result Type: vector3d
+** Boundaries: 2, minimum & maximum vector length in first component each
+* '''BlobCount''': number of input spots within a region
+** Feature Type: single match
+** Result Type: integer
+** Boundaries: 2, minimum & maximum count
+* '''BlobID''': identifier(s) of input spot
+** Feature Type: multiple match
+** Result Type: integer
+** Boundaries: none
+* '''BlobPos''': position of input spot
+** Feature Type: multiple match
+** Result Type: vector3d
+** Boundaries: none
+* '''BlobDim''': dimensions of input spot
+** Feature Type: multiple match
+** Result Type: vector5d (axis1x axis1y axis2x axis2y size)
+** Boundaries: none (atm)
+* '''Rotation''': average angle of rotation around centroid of all input data within a region
+* '''Distance''': relative change of average distance
+
+==Gesture Events==
+
+A gesture event is composed of one or more features, which all have to match the available input data
+to trigger the event.
+
+In addition to a number of features, an event can have two flags:
+* GESTURE_FLAG_ONESHOT: any input ID can trigger this event at most once
+* GESTURE_FLAG_STICKY: once this event has been triggered, the input ID is sent to this region regardless of position
+
+The gesture event doesn't need to specify an input data type through its flags; it is up to the features
+which data types they match.
+
+Features combine to form the following standard gesture events:
+* Tap: BlobCount in [1;10000], BlobID, BlobPos [Oneshot]
+* Release: BlobCount in [0;0] [Oneshot]
+* Move: Motion in [0.1;10000] [Sticky]
+* Rotate: Rotation > 1 [Sticky]
+* Scale: Distance > 1.1 or Distance < 0.9 [Sticky]
+
+==Regions==
+
+A region is a polygon, described by a list of vector3d, and followed by a list of gesture events which can
+be triggered for this region. The region also has a set of input type flags. When the corresponding
+bit for a certain input data type is not set, the region is transparent to this type. Additionally, the flag
+REGION_FLAG_STATIC can be set to denote that this region never needs to be updated.
+
+Regions are stacked from bottom to top in the order in which they are registered, i.e. the region which has been
+registered last is the topmost and is tested for input hits first.
+
+==Registration Protocol==
+
+Here's the registration protocol specification in (very relaxed) BNF:
+
+<pre>
+<region> ::= "region" <id> <flags> <num_points> <vector3d> .. <vector3d> <num_gestures> <gesture> .. <gesture>
+<gesture> ::= <name> <flags> <num_features> <feature> .. <feature>
+<feature> ::= <class> <has_result> <flags> <result> <num_bounds> <boundary> .. <boundary>
+<boundary> ::= <feature_type>
+</pre>
+
+A region is, as mentioned above, a closed polygon, consisting of <num_points> vertices. These are followed
+by <num_gestures> gesture specifications. Every gesture has a name, followed by the flags mentioned above,
+followed by <num_features> feature templates. Additionally, a region has a unique <id> and <flags> (see above).
+
+Features come in two flavors: either templates, which specify a set of boundaries or conditions the feature
+must match, or results, which contain the data from a feature that fulfilled all conditions. In the first case,
+the <has_result> field is 0. The <result> field is discarded and the boundary fields (whose type depends
+on the feature class) are transmitted. In the second case, the <result> field is transmitted, but the boundary fields are not.
+
+And here's an example data packet:
+
+<pre>
+region 139869984 0 4 262.5 142.5 0 297.5 142.5 0 297.5 177.5 0 262.5 177.5 0 1 move 1 1 Motion 0 0 0 0 2 0 0 0 10000 0 0
+</pre>
+
+==Response Protocol==
+
+<pre>
+<message> ::= <update>|<event>
+<update>  ::= "update" <id>
+<event>   ::= "gesture" <gesture>
+</pre>
+
+The response protocol is very similar to the registration protocol. Updates for a specific region can be requested through
+its id, or for all regions through id 0. Most importantly, gesture events can be delivered through the "gesture" message,
+which is followed by a serialized gesture. All features of this gesture now have the <has_result> flag set. The <result> field
+contains the result of this feature, and the boundaries are omitted.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[Home|TISCH]]
+|}
