@@ -14,19 +14,19 @@ A: Create the Window object first before you create any widgets or textures. Oth
 
 Here are the specifications for the two clear-text communication protocols used between the layers.
 
-Position Protocol: [[Position_Protocol|HAL -> Transformation Layer -> Interpretation Layer]]
+Position Protocol: [[Position-Protocol|HAL -> Transformation Layer -> Interpretation Layer]]
 
-Event Protocol: [[Event_Protocol|Interpretation Layer <-> Widget Layer]]
+Event Protocol: [[Event-Protocol|Interpretation Layer <-> Widget Layer]]
 
 ==Layer Descriptions==
 
-[[Hardware_Abstraction_Layer|Hardware Abstraction Layer]] - basically the drivers which talk to the hardware
+[[Hardware_Abstraction-Layer|Hardware Abstraction Layer]] - basically the drivers which talk to the hardware
 
-[[Transformation_Layer|Transformation Layer]] - provides calibration from hardware to screen coordinates
+[[Transformation-Layer|Transformation Layer]] - provides calibration from hardware to screen coordinates
 
-[[Interpretation_Layer|Interpretation Layer]] - transforms raw input data into gesture events
+[[Interpretation-Layer|Interpretation Layer]] - transforms raw input data into gesture events
 
-[[Widget_Layer|Widget Layer]] - registers for gesture events and produces visual output
+[[Widget-Layer|Widget Layer]] - registers for gesture events and produces visual output
 
 ==libTISCH Class Reference==
 
