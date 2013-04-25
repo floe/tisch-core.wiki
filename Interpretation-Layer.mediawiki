@@ -1,4 +1,4 @@
-The Interpretation Layer generates gestures out of the received coordinate-data. Therefore widgets register their regions with the gesture interpreter ''gestured''. If the received coordinate-data lies within a region, it is tested for all features and afterwards accordant gestures are sent to the corresponding widget. See [[Event_Protocol|Event Protocol]] for further information.
+The Interpretation Layer generates gestures out of the received coordinate-data. Therefore widgets register their regions with the gesture interpreter ''gestured''. If the received coordinate-data lies within a region, it is tested for all features and afterwards accordant gestures are sent to the corresponding widget. See [[Event-Protocol|Event Protocol]] for further information.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

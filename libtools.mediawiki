@@ -1,11 +1,11 @@
 This library provides a collection of various low-end helper classes and templates.
 
-* [[libtools_Vector|Vector]]
-* [[libtools_BasicBlob|BasicBlob]]
-* [[libtools_UDPSocket|UDPSocket]]
-* [[libtools_Thread|Thread]]
-* [[libtools_SmartPtr|SmartPtr]]
-* [[libtools_Functor|Functor]]
+* [[libtools-Vector|Vector]]
+* [[libtools-BasicBlob|BasicBlob]]
+* [[libtools-UDPSocket|UDPSocket]]
+* [[libtools-Thread|Thread]]
+* [[libtools-SmartPtr|SmartPtr]]
+* [[libtools-Functor|Functor]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

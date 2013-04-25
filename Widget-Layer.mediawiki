@@ -34,14 +34,14 @@ The Widget Layer consists of several standard widgets and can also be extended b
 
 Every widget contains a virtual method called ''action'', which receives and processes gestures. The predefined standard widgets already have an exemplary implementation of this method. Therefore, if your own widget is derived from a standard widget, and the functionality of the predefined action method is sufficient, you don't have to implement the ''action'' method. If you want to register new gestures to a standard widget, you can extend the standard ''action'' method by implementing your own ''action'' method, calling the predefined ''action'' method in addition to your own code. If you want to create a completely new widget, derived from the default widget ''Widget.h'', it is necessary to implement your own ''action'' method. A detailed description of the standard widgets is given in the following list.
 
-* [[Button_Widget|Button]]
-* [[Container_Widget|Container]]
-* [[Checkbox_Widget|Checkbox]]
-* [[Dial_Widget|Dial]]
-* [[Label_Widget|Label]]
-* [[Slider_Widget|Slider]]
-* [[Textbox_Widget|Textbox]]
-* [[Tile_Widget|Tile]]
+* [[Button-Widget|Button]]
+* [[Container-Widget|Container]]
+* [[Checkbox-Widget|Checkbox]]
+* [[Dial-Widget|Dial]]
+* [[Label-Widget|Label]]
+* [[Slider-Widget|Slider]]
+* [[Textbox-Widget|Textbox]]
+* [[Tile-Widget|Tile]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

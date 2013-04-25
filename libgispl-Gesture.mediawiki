@@ -1,6 +1,6 @@
 '''Description''' 
 
-This class encapsulates the concept of a gesture event. As a gesture is composed of features, it is derived from a <code>std::vector</code> of pointers to <code>FeatureBase</code> objects (see also [[libgestures_Feature|Feature]]). Due to the polymorphic nature of <code>Feature</code> objects, only pointers can be stored in the container. To avoid any potential memory leaks, these pointers are encapsulated in the <code>[[libtools_SmartPtr|SmartPtr]]</code> class.
+This class encapsulates the concept of a gesture event. As a gesture is composed of features, it is derived from a <code>std::vector</code> of pointers to <code>FeatureBase</code> objects (see also [[libgestures-Feature|Feature]]). Due to the polymorphic nature of <code>Feature</code> objects, only pointers can be stored in the container. To avoid any potential memory leaks, these pointers are encapsulated in the <code>[[libtools-SmartPtr|SmartPtr]]</code> class.
 
 '''Definition'''
 

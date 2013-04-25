@@ -44,6 +44,6 @@ Note that all classes which need to be transferred between layers at some point,
 
 == touchd Config File Format==
 
-The touchd tracking daemon uses a somewhat cryptic configuration file format, which is described here: [[touchd_config|touchd config file format]].
+The touchd tracking daemon uses a somewhat cryptic configuration file format, which is described here: [[touchd-config|touchd config file format]].
 
 For the libtisch-2.0 we have moved to a XML based file format to configure the touchd. The new structure is described here:

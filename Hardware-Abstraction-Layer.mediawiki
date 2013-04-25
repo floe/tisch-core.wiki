@@ -11,7 +11,7 @@ In a nutshell, the HAL is a bunch of drivers. We have several different ones alr
 * ubitrack: driver for the Ubitrack library used by the FAR departement at TUM
 * wiimoted: driver for Nintendo Wiimote, conversion from Wii &rarr; TISCH
 
-The HAL sends raw input data to the Transformation Layer. See [[Position_Protocol|Position Protocol]] for further information.
+The HAL sends raw input data to the Transformation Layer. See [[Position-Protocol|Position Protocol]] for further information.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

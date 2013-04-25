@@ -1,9 +1,9 @@
 This library provides the core functionality for the generic gesture recognition engine. In particular, these are the Region, Gesture and Feature classes.
 
-* [[libgestures_Region|Region]]
-* [[libgestures_Gesture|Gesture]]
-* [[libgestures_Feature|Feature]]
-* [[libgestures_Factory|Factory]]
+* [[libgestures-Region|Region]]
+* [[libgestures-Gesture|Gesture]]
+* [[libgestures-Feature|Feature]]
+* [[libgestures-Factory|Factory]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

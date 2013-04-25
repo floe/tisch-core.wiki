@@ -1,10 +1,10 @@
 The <code>libsimplegl</code> library provides a number of convenience classes in order to access OpenGL graphics functions independently from the operating system. Although lots of this functionality is already provided by GLUT, there are some subtle differences regarding available OpenGL features which are hidden through this library. Additionally, it provides a lightweight X3D rendering engine.
 
-* [[libsimplegl_GLUTWrapper|GLUTWrapper]]
-* [[libsimplegl_GLUTWindow|GLUTWindow]]
-* [[libsimplegl_PicoPNG|PicoPNG]]
-* [[libsimplegl_Texture|Texture]]
-* [[libsimplegl_X3DRender|X3DRender]]
+* [[libsimplegl-GLUTWrapper|GLUTWrapper]]
+* [[libsimplegl-GLUTWindow|GLUTWindow]]
+* [[libsimplegl-PicoPNG|PicoPNG]]
+* [[libsimplegl-Texture|Texture]]
+* [[libsimplegl-X3DRender|X3DRender]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

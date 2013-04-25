@@ -1,4 +1,4 @@
-The Transformation Layer receives hardware-specific data from the HAL, converts the data into screen coordinates and sends them to the Interpretation Layer. Therefore a calibration program named ''calibd'' is provided, which has to be used once, whenever a different hardware is used. See [[Position_Protocol|Position Protocol]] for further information.
+The Transformation Layer receives hardware-specific data from the HAL, converts the data into screen coordinates and sends them to the Interpretation Layer. Therefore a calibration program named ''calibd'' is provided, which has to be used once, whenever a different hardware is used. See [[Position-Protocol|Position Protocol]] for further information.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[Home| &larr;]] || [[Home|TISCH]]

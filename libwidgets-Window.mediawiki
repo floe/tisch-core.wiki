@@ -10,7 +10,7 @@ The window class is derived from two separate classes: <code>GLUTWindow</code> a
 
 '''Methods'''
 
-<code>Window</code> defines no additional methods. In most cases, developers will use the methods inherited from <code>[[libwidgets_Container|Container]]</code> to add widgets to the window.
+<code>Window</code> defines no additional methods. In most cases, developers will use the methods inherited from <code>[[libwidgets-Container|Container]]</code> to add widgets to the window.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
 ! [[libwidgets| &larr;]] || [[Home|TISCH]]
