@@ -1,0 +1,48 @@
+The Widget Layer consists of several standard widgets and can also be extended by new widgets. A widget provides an interaction area which reacts on different gestures defined by its functionality and also a draw method which defines its display. For the individual usage of widgets, it is possible to add completely new widgets or extend/modify the existing ones.
+
+==Available Widgets==
+{| border="1" | style="text-align: center;" |
+|+ Available Widgets with corresponding gestures
+!  !! Tap !! Release !! Move !! Rotate!! Scale 
+|-
+! Button
+| X || X || || || 
+|-
+! Checkbox
+| X || X || || ||
+|-
+! Container
+| X || X || X || X || X 
+|-
+! Dial
+| || || || X ||
+|-
+! Label
+| || || || || 
+|-
+! Slider
+| || || X || || 
+|-
+! Textbox
+| X || || || ||
+|-
+! Tile
+| X || X || X || X || X
+|}
+
+==Usage of Widgets==
+
+Every widget contains a virtual method called ''action'', which receives and processes gestures. The predefined standard widgets already have an exemplary implementation of this method. Therefore, if your own widget is derived from a standard widget, and the functionality of the predefined action method is sufficient, you don't have to implement the ''action'' method. If you want to register new gestures to a standard widget, you can extend the standard ''action'' method by implementing your own ''action'' method, calling the predefined ''action'' method in addition to your own code. If you want to create a completely new widget, derived from the default widget ''Widget.h'', it is necessary to implement your own ''action'' method. A detailed description of the standard widgets is given in the following list.
+
+* [[Button_Widget|Button]]
+* [[Container_Widget|Container]]
+* [[Checkbox_Widget|Checkbox]]
+* [[Dial_Widget|Dial]]
+* [[Label_Widget|Label]]
+* [[Slider_Widget|Slider]]
+* [[Textbox_Widget|Textbox]]
+* [[Tile_Widget|Tile]]
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}

@@ -1,0 +1,18 @@
+In a nutshell, the HAL is a bunch of drivers. We have several different ones already available:
+
+* touchd: driver for vision-based interactive surfaces (DI, FTIR, shadow tracking)
+** Requirements:
+*** libdc1394 for Firewire cams under Linux or OS X
+*** Video4Linux2 driver for webcams etc. under Linux
+*** DirectShow driver for any camera under Windows
+* diamondtouch: driver for the DT input system - needs testing
+* MPX integration: actually part of the widget layer; allows to use multiple mice as input hardware
+* TUIO: driver for the often-used TUIO Protocol, capable of TUIO &rarr; TISCH and TISCH &rarr; TUIO - needs testing
+* ubitrack: driver for the Ubitrack library used by the FAR departement at TUM
+* wiimoted: driver for Nintendo Wiimote, conversion from Wii &rarr; TISCH
+
+The HAL sends raw input data to the Transformation Layer. See [[Position_Protocol|Position Protocol]] for further information.
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}
