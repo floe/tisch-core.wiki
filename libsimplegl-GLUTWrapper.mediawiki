@@ -7,5 +7,5 @@
 * <code> template <class T> void glutPaintArrays( int num, T* vertices, T* texcoord = 0, T* normals = 0, GLenum mode = GL TRIANGLE STRIP, GLenum where = GL TEXTURE0 )</code> This function draws one single vertex array with num triples of type T. Optionally, a 2D texture coordinate array and a 3D normal array of the same type can also be specified.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplegl| &larr;]] || [[Home|TISCH]]
 |}

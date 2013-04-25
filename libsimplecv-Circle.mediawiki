@@ -14,5 +14,5 @@ Similar to <code>Line</code>, this class represents the Bresenham circle algorit
 * <code>void follow()</code> executes <code>foreach</code> for all points.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplecv| &larr;]] || [[Home|TISCH]]
 |}

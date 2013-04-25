@@ -17,5 +17,5 @@ The <code>addr</code> parameter specifies the local address on which this socket
 * <code> void flush()</code>discards all buffer contents and clears all error flags, thereby resetting the socket state.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}

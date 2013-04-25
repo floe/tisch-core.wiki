@@ -7,5 +7,5 @@ The <code>libsimplegl</code> library provides a number of convenience classes in
 * [[libsimplegl_X3DRender|X3DRender]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

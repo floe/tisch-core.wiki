@@ -29,5 +29,5 @@ This class provides a simple encapsulation of a 3-vector along with a number of 
 * <code> void rotate( double angle )</code> rotates the vector around the specified angle in the x-y plane.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}

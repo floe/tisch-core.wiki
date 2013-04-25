@@ -13,5 +13,5 @@ This completely passive class can be used to display a static text label.
 * <code>void set( std::string& label )</code> changes the displayed text.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

@@ -26,5 +26,5 @@ This class provides a generic wrapper for an OpenGL texture. It is templated wit
 * <code> void read( GLvoid* data )</code> writes the texture contents to the specified memory location.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplegl| &larr;]] || [[Home|TISCH]]
 |}

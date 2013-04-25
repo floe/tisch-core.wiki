@@ -16,5 +16,5 @@ The container widget can be used to group other widgets together. It is derived 
 * <code> template<typename T> void deleteWidgets()</code> deletes all Widgets of a certain type in the Container
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

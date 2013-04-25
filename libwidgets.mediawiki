@@ -13,5 +13,5 @@ The last library, <code>libwidgets</code>, offers a high-level programming inter
 * [[libwidgets_Window|Window]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

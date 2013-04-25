@@ -14,5 +14,5 @@ The slider widget has the purpose of adjusting a numerical value by linearly mov
 * <code> void set( double val )</code> sets the slider's current position. Values outside the [0; 1] range will be clipped.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

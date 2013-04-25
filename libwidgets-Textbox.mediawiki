@@ -14,5 +14,5 @@ The textbox class is directly derived from [[libwidgets_Widget|Widget]]. It prov
 * <code> void set( std::string text )</code> changes the text field contents.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

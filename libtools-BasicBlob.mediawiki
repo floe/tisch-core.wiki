@@ -19,5 +19,5 @@ This class describes a generic input object through properties such as size, pos
 * <code> Vector axis1,axis2</code> Major and minor axis of the equivalent ellipse.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}

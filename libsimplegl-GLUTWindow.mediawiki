@@ -36,5 +36,5 @@ This class provides an object-oriented wrapper around a toplevel window with ass
 * <code> void entry( int num, int state )</code> are the pointer specific virtual callbacks. These also correspond to their GLUT-specific counterparts with the exception that the all have an additional first parameter <code>num</code> which contains the ID of the pointer that triggered the callback.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplegl| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplegl| &larr;]] || [[Home|TISCH]]
 |}

@@ -13,5 +13,5 @@ A functor is a "canned function call". A reference to a normal function is store
 * <code> operator() ()</code> - calls the stored function with the stored parameters, e.g. <code> func()</code>
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}

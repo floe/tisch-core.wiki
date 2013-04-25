@@ -8,5 +8,5 @@ This library provides a collection of various low-end helper classes and templat
 * [[libtools_Functor|Functor]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

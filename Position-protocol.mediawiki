@@ -63,5 +63,5 @@ A typical data stream looks as follows (each line is a single UDP packet):
 </pre>
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

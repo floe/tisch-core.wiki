@@ -15,5 +15,5 @@ A specialised variant of the button is the checkbox. Tapping toggles between two
 * <code>int get()</code> returns the value of <code>checked</code>
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

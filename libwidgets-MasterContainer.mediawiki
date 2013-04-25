@@ -14,5 +14,5 @@ A master container exists to handle a special case: one toplevel container shoul
 * <code> void adjust( int w, int h )</code> When the containing window changes its size, then the <code>MasterContainer</code> should be notified of this change by calling the adjust method with the new dimensions as parameters.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

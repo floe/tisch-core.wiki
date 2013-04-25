@@ -6,5 +6,5 @@ This library provides the core functionality for the generic gesture recognition
 * [[libgestures_Factory|Factory]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

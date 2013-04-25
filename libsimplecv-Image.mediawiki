@@ -46,5 +46,5 @@ In all following methods, target images should always have the same size as the 
 * <code> void subtract( const IntensityImage& i1, const IntensityImage& i2 )</code> subtracts two images from each other. Negative result values are clamped to 0.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplecv| &larr;]] || [[Home|TISCH]]
 |}

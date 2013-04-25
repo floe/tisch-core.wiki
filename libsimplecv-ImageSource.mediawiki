@@ -32,5 +32,5 @@ These constructors create concrete implementations of image sources. The paramet
 * <code> void printInfo( int feature = 0 )</code> displays either information about the selected feature or about the camera state in general.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libsimplecv| &larr;]] || [[TISCH|TISCH]]
+! [[libsimplecv| &larr;]] || [[Home|TISCH]]
 |}

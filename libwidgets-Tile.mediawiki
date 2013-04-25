@@ -13,5 +13,5 @@ The tile widget is also a very useful object, especially for common multi-touch 
 <code>Tile</code> does not define any methods beyond those inherited from <code>Button</code> and <code>Widget</code>.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

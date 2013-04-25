@@ -14,5 +14,5 @@ The dial widget has the same purpose as a slider, which is to allow modification
 * <code> void set( double val )</code> sets the dial's current position. Values outside the [0; 2<math>\pi</math>] range will be clipped.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

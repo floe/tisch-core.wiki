@@ -7,5 +7,5 @@ The helper classes <code> ColorLUT, YUYVImage </code> and <code> YUV420Image</co
 * [[libsimplecv_Circle|Circle]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

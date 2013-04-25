@@ -44,5 +44,5 @@ Every widget contains a virtual method called ''action'', which receives and pro
 * [[Tile_Widget|Tile]]
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

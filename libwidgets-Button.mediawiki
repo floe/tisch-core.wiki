@@ -14,5 +14,5 @@ The button is one of the most basic components of many interfaces. This widget r
 * <code>void release()</code> is called when all input objects have been removed from the region.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

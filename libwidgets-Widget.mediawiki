@@ -25,5 +25,5 @@ This class is the virtual base class for all other widgets. It provides the basi
 
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libwidgets| &larr;]] || [[TISCH|TISCH]]
+! [[libwidgets| &larr;]] || [[Home|TISCH]]
 |}

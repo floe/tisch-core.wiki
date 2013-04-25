@@ -16,5 +16,5 @@ This class provides a simple object-oriented wrapper around an execution thread.
 * <code> void release()</code> releases the internal mutex, allowing other threads to lock it.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}

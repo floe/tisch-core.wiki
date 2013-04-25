@@ -14,5 +14,5 @@ In a nutshell, the HAL is a bunch of drivers. We have several different ones alr
 The HAL sends raw input data to the Transformation Layer. See [[Position_Protocol|Position Protocol]] for further information.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+! [[Home| &larr;]] || [[Home|TISCH]]
 |}

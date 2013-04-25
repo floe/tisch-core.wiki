@@ -14,5 +14,5 @@ This class encapsulates the concept of a gesture event. As a gesture is composed
 * <code>int flags()</code> returns the gesture's flags.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libgestures| &larr;]] || [[TISCH|TISCH]]
+! [[libgestures| &larr;]] || [[Home|TISCH]]
 |}

@@ -14,5 +14,5 @@ As libTISCH relies heavily on the STL, there are occasions where pointers have t
 * <code> X* get()</code> will explicitly return the internally stored pointer.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libtools| &larr;]] || [[TISCH|TISCH]]
+! [[libtools| &larr;]] || [[Home|TISCH]]
 |}
