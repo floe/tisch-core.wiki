@@ -1,0 +1,67 @@
+The position protocol is used to transmit the locations of any interaction happening on the surface.
+Each packet should be sent atomically, e.g. as a single UDP packet. 
+
+Two packet types are defined:
+
+''Frame packets'' are sent once for every sensor reading (regardless of the sensor type) and provide a means of synchronization.
+Every frame packet is followed by any number of object packets which describe tracking information about the objects detected by the sensor(s).
+
+''Object packets'' specify tracking information and contain, in this order:
+* type of object
+* location of centroid
+* size of object
+* unique identifier
+* parent identifier - e.g. all fingers from one hand could have the same parent id
+* location of peak - e.g. tip of outstretched finger on a hand
+* major & minor axis - e.g. optical axes of blob or orientation of marker object
+
+Specification in EBNF:
+
+<pre>
+<packet> ::= <framepkt> | <objectpkt>
+
+<framepkt>  ::= frame <integer>
+<objectpkt> ::= <type> <center> <size> <id> <parent> <peak> <axis1> <axis2>
+
+<type>   ::= <string>
+
+<center> ::= <vector2d>
+
+<size>   ::= <float>
+<id>     ::= <integer>
+<parent> ::= <integer>
+
+<peak>   ::= <vector2d>
+<axis1>  ::= <vector2d>
+<axis2>  ::= <vector2d>
+
+<vector2d> ::= <float> <float>
+</pre>
+
+A typical data stream looks as follows (each line is a single UDP packet):
+
+<pre>
+   frame 58
+   shadow 525.448 164.964 2651 1 0 537.069 234.838 7.37087 3.57871
+   shadow 524.19 271.581 397 52 0 536.056 300.984 4.8441 1.84768
+   finger 528.71 294.361 62 15 52 534.256 300.903 1.51771 1.1851
+   frame 59
+   shadow 525.497 164.022 2677 1 0 515.168 235.787 7.19392 3.42728
+   shadow 524.375 272.07 388 52 0 536.056 300.984 4.64399 1.73417
+   shadow 523.346 -5.27197 333 60 0 579.937 -1.14064 30.0309 -3.31254
+   finger 528.873 294.308 64 15 52 532.328 302.638 1.22306 0.898266
+   frame 60
+   shadow 525.287 163.491 2653 1 0 537.069 234.838 7.6133 3.56205
+   shadow 524.075 271.515 398 52 0 536.056 300.984 4.92585 1.83974
+   shadow 519.291 -4.98359 333 60 0 456.863 -10.5232 32.3352 -3.00597
+   finger 528.84 294.698 63 15 52 528.604 304.291 1.23406 0.895245
+   frame 61
+   shadow 525.033 163.635 2673 1 0 537.069 234.838 7.80534 3.67395
+   shadow 524.023 271.354 402 52 0 536.056 300.984 4.99329 1.85648
+   shadow 519.793 -4.6126 311 60 0 579.792 0.83203 30.2325 -2.94846
+   finger 528.764 294.496 66 15 52 528.604 304.291 1.07833 0.79455
+</pre>
+
+{| border="1" cellspacing="0" cellpadding="5" align="right"
+! [[TISCH| &larr;]] || [[TISCH|TISCH]]
+|}
