@@ -1,4 +1,4 @@
-===Tangible Interactive Surfaces for Collaboration between Humans===
+=Tangible Interactive Surfaces for Collaboration between Humans=
 
 For a high-level overview of libtisch, see [[http://tisch.sourceforge.net]]. The wiki is supposed to provide in-depth developer documentation.
 
