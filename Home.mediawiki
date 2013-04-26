@@ -39,7 +39,7 @@ Note that all classes which need to be transferred between layers at some point,
 * [[libtools|libtools]]
 * [[libsimplecv|libsimplecv]]
 * [[libsimplegl|libsimplegl]]
-* [[libgestures|libgestures]]
+* [[libgispl|libgispl]]
 * [[libwidgets|libwidgets]]
 
 == touchd Config File Format==
