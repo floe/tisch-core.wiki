@@ -17,5 +17,5 @@ The feature class is the most basic building block for the formalisms used in li
 * <code>const char* name()</code> This function also has to be overloaded in all derived features and should return a constant string specifying the feature's name.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libgestures| &larr;]] || [[Home|TISCH]]
+! [[libgispl| &larr;]] || [[Home|TISCH]]
 |}

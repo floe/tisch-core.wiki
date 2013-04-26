@@ -16,5 +16,5 @@ This class is derived from <code>std::vector< Vector ></code> which describes th
 * <code>std::vector<Gesture> gestures</code> allows access to the gestures which are currently active for this region.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libgestures| &larr;]] || [[Home|TISCH]]
+! [[libgispl| &larr;]] || [[Home|TISCH]]
 |}

@@ -3,5 +3,5 @@
 The <code>Factory</code> class is responsible for generating feature objects by name. As a single, global factory object exists which can be accessed through the global function <code>g_factory()</code>, it is usually not necessary to create other factories. However, it is important in this context to always add the macro <code>RegisterFeature( FeatureClassName );</code> once to every source file which defines a new feature class. This macro ensures that the new feature type can be constructed by the global factory object.
 
 {| border="1" cellspacing="0" cellpadding="5" align="right"
-! [[libgestures| &larr;]] || [[Home|TISCH]]
+! [[libgispl| &larr;]] || [[Home|TISCH]]
 |}
