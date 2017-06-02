@@ -1,0 +1,248 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+        "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>TISCH - Tangible Interactive Surfaces for Collaboration between Humans</title>
+  <link rel="stylesheet" type="text/css" href="tisch.css"/>
+  <link href="https://plus.google.com/114302270077723260145/" rel="publisher" />
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+</head>
+
+<body style="bgcolor:#ffffff">
+
+<div style="float:right; width:300px; padding: 0px 0px 0px 100px">
+	<a name="contents"><h3>Contents</h3></a>
+	<a href="#news">News</a><br/>
+	<a href="#intro">Introduction</a><br/>
+	<a href="#shots">Screenshots</a><br/>
+	<a href="#down" >Download</a><br/>
+	<a href="#arch" >Architecture</a><br/>
+	<a href="#todo" >Things to do</a><br/>
+	<a href="#ack"  >Acknowledgements</a><br/>
+</div>
+
+<img src="tischlogo.png" style="float:left; width:300px; padding: 0px 50px 50px 0px" alt="TISCH Logo"/>
+
+<div style="text-align:center">
+	<br/>
+	<h1>TISCH</h1>
+	<h5>Tangible Interactive Surfaces for Collaboration between Humans</h5>
+
+	A cross-platform, cross-device multitouch development framework.<br/><br/>
+	<a href="https://plus.google.com/114302270077723260145/?prsrc=3" style="text-decoration: none;">
+	<img src="https://ssl.gstatic.com/images/icons/gplus-32.png" width="32" height="32" style="vertical-align:middle; border: 0;"/>
+	Connect to libTISCH on Google+!</a>
+</div>
+
+<br/><br/><br/><br/>
+<a name="news"><h3>News</h3></a>
+
+<div class="text">
+	<b>08.11.2010</b><br/><br/>
+	<i>Yay, a new release after nearly one year - 2.0.2 "Better Late Than Never"!</i><br/><br/>
+	Main new features:
+	<ul>
+	<li>improved Kinect support
+	<li>XML-based configuration files for the tracking daemon
+	<li>integrated gesture recognition daemon into frontend
+	<li>lots and lots of bugfixes
+	</ul>
+  Downloads:
+	<ul>
+	<li>Windows: <a href="https://sourceforge.net/projects/tisch/files/libtisch/2.0/libtisch2-2.0.2.zip/download">Source package download</a> (needs Windows SDK and <a href="http://freeglut.sf.net/">FreeGLUT</a>)
+	<li>MacOS X: <a href="https://sourceforge.net/projects/tisch/files/libtisch/2.0/libtisch2-2.0.2.tar.gz/download">Source package download</a> (needs XCode development packages)<br/>
+	<li>Linux: <a href="https://sourceforge.net/projects/tisch/files/libtisch/2.0/libtisch2-2.0.2.tar.gz/download">Source package download</a> (needs build-essential,freeglut3-dev)<br/>
+	<li>Ubuntu Oneiric/Natty/Maverick/Lucid (11.10 - 10.04): super-quick installation via PPA:<br/>
+	<pre class="code" style="width:60em">
+sudo apt-add-repository ppa:floe/libtisch
+sudo apt-get update
+sudo apt-get install libtisch2 libtisch2-dev libtisch2-csharp libtisch2-java libtisch2-python</pre>
+	</ul>
+</div>
+<br/>
+
+<div class="text">
+	<b>14.11.2010</b><br/><br/>
+	<i>We've got a new release - 1.1.2 "Fire Engine" - now with Kinect support!</i><br/>
+	<ul>
+	<li>Windows: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.2/libtisch-1.1.2.zip/download">Source package download</a> (needs Windows SDK and <a href="http://freeglut.sf.net/">FreeGLUT</a>)
+	<li>MacOS X: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.2/libtisch-1.1.2.tar.gz/download">Source package download</a> (needs XCode development packages)<br/>
+	<li>Linux: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.2/libtisch-1.1.2.tar.gz/download">Source package download</a> (needs build-essential,freeglut3-dev)<br/>
+	<li>Ubuntu Maverick/Lucid/Karmic: super-quick installation via PPA:<br/>
+	<pre class="code" style="width:60em">
+sudo apt-add-repository ppa:floe/libtisch
+sudo apt-get update
+sudo apt-get install libtisch libtisch-dev libtisch-csharp libtisch-java libtisch-python</pre>
+	</ul>
+</div>
+<br/>
+
+<div class="text">
+	<b>28.7.2010</b><br/><br/>
+	<i>We've got a new release - 1.1.0 "November Rain"!</i><br/>
+	<ul>
+	<li>Windows: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.0/libtisch-1.1.0.zip/download">Source package download</a> (needs Windows SDK and <a href="http://freeglut.sf.net/">FreeGLUT</a>)
+	<li>MacOS X: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.0/libtisch-1.1.0.tar.gz/download">Source package download</a> (needs XCode development packages)<br/>
+	<li>Linux: <a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.0/libtisch-1.1.0.tar.gz/download">Source package download</a> (needs build-essential,freeglut3-dev)<br/>
+</div>
+<br/>
+
+
+<a name="intro"><h3>Introduction</h3></a>
+
+<div class="text">
+	Since 2006, there has been quite a lot of research into multitouch user interfaces, largely thanks to Jeff Han.
+	Many people have started building their own hardware, and commercial devices are also starting to become
+	available.<br/><br/>
+
+	To enable easy development of applications for such multitouch- and tangible-based GUIs, we present <code>libTISCH</code>, 
+	a cross-platform, cross-device multitouch development framework. Some of the more prominent features include:
+
+	<ul>
+		<li>ready-to-use multitouch widgets based on OpenGL
+		<li>reconfigurable, hardware-independent gesture recognition engine
+		<li>support for widely used (move, scale, rotate..) as well as custom gestures
+	</ul>
+	<ul>
+		<li>hardware drivers for Kinect, FTIR, DI, Wiimote, DiamondTouch..
+		<li>TUIO converters: source and sink
+	</ul>
+	<ul>
+		<li>cross-platform: Linux, MacOS X, Windows (32 and 64 bit)
+		<li>cross-language: C++ with bindings for C#, Java, Python
+	</ul>
+
+</div>
+<br/>
+
+
+<a name="shots"><h3>Screenshots (Teasers ;-) from libTISCH 1.1 &amp; 2.0</h3></a>
+
+<div class="text" style="width:1200px">
+	<div style="text-align:center; float:right">
+		<img src="touchd.png" style="width:375px" alt="touchd screenshot"/><br/>
+		Tracking daemon in shadow-tracking mode.
+	</div>
+	<div style="text-align:center; float:left">
+		<img src="demo.png" style="width:350px" alt="Widget demo screenshot"/><br/>
+		Demo of various multitouch widgets.
+	</div>
+	<div style="text-align:center">
+		<img src="picview.jpg" style="width:395px" alt="Sudoku screenshot"/><br/>
+		The ubiquitous picture browser.
+	</div>
+</div>
+<br/>
+
+
+<a name="down"><h3>Download</h3></a>
+
+<h5>libTISCH</h5>
+
+<div class="text">
+	Of course, an abstract architecture is much more valuable with a reference implementation. Our cross-platform (Linux, Windows, Mac)
+	reference implementation is <code>libTISCH</code>. The following releases are available:
+	<ul>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/2.0/"><code>libtisch-2.0</code></a>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.2/"><code>libtisch-1.1.2</code></a>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.1/"><code>libtisch-1.1.1</code></a>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1.0/"><code>libtisch-1.1.0</code></a>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/1.1/"><code>libtisch-1.1</code></a>
+		<li><a href="https://sourceforge.net/projects/tisch/files/libtisch/1.0/"><code>libtisch-1.0</code></a>
+	</ul>
+	Additional releases may be available on our <a href="http://sourceforge.net/projects/tisch/">project site</a>.
+	In order to reach a large user base, we decided to release <code>libTISCH</code> under
+	<a href="http://www.gnu.org/licenses/lgpl.html">LGPL</a>. 
+	If you are interested in using <code>libTISCH</code>, please subscribe to the
+	<a href="https://lists.sourceforge.net/lists/listinfo/tisch-users">mailing list</a> where I'll post updates.
+
+	Documentation (sort of ;-) is available in the <a href="http://sourceforge.net/apps/mediawiki/tisch/">Wiki</a>.
+
+	For bleeding-edge development versions, please see the
+	<a href="http://tisch.svn.sourceforge.net/viewvc/tisch/">Sourceforge SVN</a>.
+</div>
+
+
+<h5>FreeGLUT Win7/XInput2 Multitouch Patch</h5>
+
+<div class="text">
+  <emph>Update: this patch has been merged into the FreeGLUT codebase and will be
+	part of the upcoming release 2.8.0. Consequently, the patch is no longer needed,
+	but will remain here for archival purposes.</emph><br/>
+	Here's a patch to <a href="http://freeglut.sf.net/">FreeGLUT</a> which
+	enables the Windows 7 multitouch and the XInput2 multi-pointer callbacks.
+	The patch was tested against the current FreeGLUT 2.6.0 SVN version. 
+	Note that the Windows part is still not very well tested.
+	<a href="freeglut-2.6.0-multi.patch"><code>freeglut-2.6.0-multi.patch</code></a>
+</div>
+<br/>
+
+
+<a name="arch"><h3>Architecture</h3></a>
+
+<img src="layers.png" style="float:right; height:600px; padding: 0px 50px" alt="Architecture Layers"/>
+<div class="text">
+	As stated above, we believe that the logical next step is the design of a software architecture that allows developers to
+	focus on writing applications instead of focusing on low-level stuff like hardware issues, gesture recognition 
+	and so on. Especially the gesture recognition is of importance here; a common interface which provides applications
+	with semi-standardized events instead of raw input data should be a great step towards easier development. In our paper
+	<a href="http://campar.in.tum.de/Chair/PublicationDetail?pub=echtler2008mtarch">"A Multitouch Software Architecture"</a>,
+	we provide a draft of such an architecture. For an instant overview, see the image on the right.<br/><br/>
+
+	The ultra-short summary of the four layers, from bottom to top:
+	<ul>
+		<li><span style="font-weight:bold">hardware abstraction layer:</span> takes raw data from the input hardware and generates data packets containing the positions of hands, fingers and objects (if available)</li>
+		<li><span style="font-weight:bold">transformation layer:</span> converts the data into screen coordinates and outputs transformed data packets</li>
+		<li><span style="font-weight:bold">interpretation layer:</span> reads screen-aligned input positions and converts them to gesture events</li>
+		<li><span style="font-weight:bold">widget layer:</span> registers for gesture events and generates visual output</li>
+	</ul>
+
+	All data exchange between the layers is done through clear-text messages over UDP as transport protocol. Although this
+	might turn out to be a source of latency, we selected UDP because it allows for the most flexibility in choosing platforms
+	and languages for alternative implementations of any layer (which we want to encourage!). Moreover, our first tests show a
+	surprisingly small additional latency resulting from the use of UDP.
+</div>
+<br/>
+
+
+<a name="todo"><h3>Things To Do</h3></a>
+
+<div class="text">
+	No library is ever complete, which is why we still need..
+	<ul>
+		<li>improved developer documentation in the <a href="http://sourceforge.net/apps/mediawiki/tisch/">Wiki</a></li>
+		<li>more gesture/feature specifications</li>
+		<li>more widgets, e.g.
+			<ul>
+				<li>Menu</li>
+				<li>Map</li>
+				<li>...</li>
+			</ul>
+		</li>
+	</ul>
+	..and above all: <span style="font-style:italic">discussion!</span><br/><br/>
+
+	If you notice any sort of bug or glitch, please take a second to open a <a href="https://sourceforge.net/tracker/?group_id=232685">tracker item</a>, post to the <a href="https://lists.sourceforge.net/lists/listinfo/tisch-users">mailing list</a> or simply send me an email ( echtler &auml;t in.tum.de ).
+</div>
+<br/>
+
+
+<a name="ack"><h3>Acknowledgements</h3></a>
+
+<div class="text">
+	My name is <a href="http://campar.in.tum.de/Main/FlorianEchtler">Florian Echtler</a>, 
+	and I designed and wrote large parts of this library during my <a href="http://campar.in.tum.de/Chair/PublicationDetail?pub=echtler2009phd">PhD thesis</a>
+	work with  <a href="http://campar.in.tum.de/Main/GudrunKlinker">Prof. Gudrun Klinker</a>
+	at the <a href="http://www.in.tum.de/">computer science department</a> of 
+	<a href="http://www.tum.de/">TUM</a> in Munich, Germany. Other contributors include Andreas Dippon, Nikolas D&ouml;rfler, Daniel Pustka, Martin Schanzenbach, Eva Artinger, Martin Kleinhans, Lode Vandevenne, Johannes Woehler, Darren Leigh and Norbert Wiedermann. Thanks!<br/>
+	<!--img src="logos.png" style="width:200px; padding:0px"-->
+
+	<br/>Validated <img src="xhtml11.png" style="vertical-align:middle" alt="XHTML 1.1/><img src="css20.png" style="vertical-align:middle" alt="CSS 2.0"/> - 
+	Hosting provided by: <a href="http://sourceforge.net/projects/tisch"><img src="http://sflogo.sourceforge.net/sflogo.php?group_id=232685&type=12" style="vertical-align:middle;border:0" width="120" height="30" border="0" alt="Get TISCH at SourceForge.net. Fast, secure and Free Open Source software downloads"/></a>
+</div>
+
+</body>
+</html>
+
